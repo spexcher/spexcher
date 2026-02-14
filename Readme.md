@@ -1,63 +1,104 @@
 <h1 align="center">Hi 👋, I'm Gourab Modak</h1>
+<h3 align="center">Systems Builder • Competitive Programmer • ML Engineer</h3>
 
-<h3 align="center">Computer Science Student at JGEC & Data Science Scholar at IIT Madras</h3>
-
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=spexcher&label=Profile%20views&color=0e75b6&style=flat" alt="spexcher" /> </p>
-
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=spexcher" alt="spexcher" /></a> </p>
-
-<p align="left"> <a href="https://twitter.com/spexcher" target="blank"><img src="https://img.shields.io/twitter/follow/spexcher?logo=twitter&style=for-the-badge" alt="spexcher" /></a> </p>
-
-- 🔭 I’m currently working on **[Ceditor](https://ceditor.vercel.app/)**, a browser-based IDE for competitive programmers.
-
-- 🌱 I’m currently learning **Advanced Machine Learning and Scalable System Design.**
-
-- 👯 I’m looking to collaborate on **Open-source Competitive Programming tools and ML research.**
-
-- 🤝 I’m looking for help with **Advanced Algorithm optimization and Large Language Models.**
-
-- 💬 Ask me about **DSA, C++, EEG Signal Processing, or Full-stack Web Dev.**
-
-- 📫 How to reach me **gourabmodak28092003@gmail.com**
-
-- ⚡ Fun fact **I have solved over 1,500 DSA problems across LeetCode, Codeforces, and CodeChef!**
-
-- 👨‍💻 All of my projects are available at **[https://spexcher.vercel.app/](https://spexcher.vercel.app/)**
-
-- 📝 I regularly write articles on **[Personal Blog / Portfolio](https://spexcher.vercel.app/)**
-
-- 📄 Know about my experiences **[Download My Resume](https://drive.google.com/file/d/1hU20N4xeJDuCum5JtI8Ha-R-p9Kc_WL_/view?usp=sharing)**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://github.com/spexcher" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg" alt="spexcher" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/gourabmodak" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="gourabmodak" height="30" width="40" /></a>
-<a href="https://leetcode.com/spexcher" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="spexcher" height="30" width="40" /></a>
-<a href="https://codeforces.com/profile/spexcher" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codeforces.svg" alt="spexcher" height="30" width="40" /></a>
-<a href="https://www.codechef.com/users/spexcher" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codechef.svg" alt="spexcher" height="30" width="40" /></a>
-<a href="https://kaggle.com/spexcher" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/kaggle.svg" alt="spexcher" height="30" width="40" /></a>
-<a href="https://twitter.com/spexcher" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="spexcher" height="30" width="40" /></a>
-<a href="https://stackoverflow.com/users/32111577/spexcher" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/stack-overflow.svg" alt="spexcher" height="30" width="40" /></a>
+<p align="center">
+B.Tech CSE @ JGEC (CGPA: 9.33) | BS in Data Science @ IIT Madras (CGPA: 9.63)  
+Ex-SWE Intern @ IIT Mandi iHub | 3★ CodeChef | 1500+ DSA Problems Solved
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> 
-<a href="https://isocpp.org/" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=cpp" alt="cplusplus" width="40" height="40"/> </a> 
-<a href="https://www.python.org/" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=py" alt="python" width="40" height="40"/> </a> 
-<a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=java" alt="java" width="40" height="40"/> </a> 
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=js" alt="javascript" width="40" height="40"/> </a> 
-<a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=react" alt="react" width="40" height="40"/> </a> 
-<a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=nodejs" alt="nodejs" width="40" height="40"/> </a> 
-<a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=express" alt="express" width="40" height="40"/> </a> 
-<a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=scikitlearn" alt="scikit_learn" width="40" height="40"/> </a> 
-<a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=pytorch" alt="pytorch" width="40" height="40"/> </a> 
-<a href="https://mysql.com" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=mysql" alt="mysql" width="40" height="40"/> </a> 
-<a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=linux" alt="linux" width="40" height="40"/> </a> 
-<a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=git" alt="git" width="40" height="40"/> </a>
+---
+
+## 🚀 About Me
+
+I’m a Computer Science undergraduate passionate about **building scalable systems**,  
+**competitive programming**, and **applied machine learning**.
+
+I enjoy working at the intersection of:
+
+- ⚙️ Distributed Systems & Backend Engineering  
+- 🧠 Machine Learning & Signal Processing  
+- 📊 Data Structures & Algorithms  
+- 🌐 Developer Tools for Competitive Programmers  
+
+Currently focused on **Advanced ML**, **Scalable System Design**, and **LLM optimization**.
+
+---
+
+## 💼 Experience
+
+### 🔹 Software Engineering Intern — IIT Mandi iHub & HCi Foundation
+- Built an **automated EEG signal processing pipeline** (64-channel ANT Neuro devices).
+- Reduced manual preprocessing time by **40%** across 150+ patients.
+- Developed 7 ML models (SVM, RF, KNN) achieving **80%+ accuracy** in Parkinson’s classification.
+- Improved model performance by **20% using Grid Search tuning**.
+- Built a QR-based system to automate lab workflows.
+
+---
+
+## 🛠 Featured Projects
+
+### 🧠 AegisQueue — Distributed Job Queue & Scheduler
+**FastAPI • MongoDB • Concurrency • Worker Heartbeats**
+
+- Designed atomic job locking to guarantee single execution under concurrency.
+- Implemented state-driven lifecycle with retries & failure persistence.
+- Added worker liveness monitoring & auto recovery (<30s).
+- Built priority-based scheduling using atomic MongoDB operations.
+
+---
+
+### 💻 Competitive Programming Editor (Ceditor)
+**React • Node.js • Monaco Editor • Vercel**
+
+- Browser-based IDE with IntelliSense for 6+ languages.
+- Eliminates local compiler setup.
+- Reduced implementation time during contests by **60–70%**.
+- Optimized for low-bandwidth performance.
+
+🔗 Live: https://ceditor.vercel.app/
+
+---
+
+## 🏆 Achievements
+
+- 🌍 **Global Rank 211/500,000+** — TCS CodeVita Season 13 (Round 1)
+- 🥈 **NPTEL Silver Medalist (Top 5%)**
+- ⭐ **3★ CodeChef**
+- 🧩 Solved **1500+ DSA problems**
+- 🥈 2nd Prize — IIT Kharagpur Techfest (Voyager Robotics)
+
+---
+
+## 🧑‍💻 Technical Stack
+
+**Languages:**  
+C++ • Python • Java • JavaScript • SQL  
+
+**Backend & Systems:**  
+FastAPI • Node.js • Express • REST APIs • Distributed Workers  
+
+**Databases:**  
+MongoDB • MySQL • Indexing • Transactions  
+
+**Core CS:**  
+DSA • OOP • OS • DBMS • Concurrency  
+
+**Frontend & Tools:**  
+React • Tailwind CSS • Git • Postman • VS Code  
+
+---
+
+## 📫 Connect With Me
+
+- 🌐 Portfolio: https://spexcher.vercel.app/
+- 💼 LinkedIn: https://linkedin.com/in/gourabmodak
+- 🧠 LeetCode: https://leetcode.com/spexcher
+- 🏁 Codeforces: https://codeforces.com/profile/spexcher
+- ⭐ CodeChef: https://www.codechef.com/users/spexcher
+- 📧 Email: gourabmodak28092003@gmail.com
+
+---
+
+<p align="center">
+Building scalable systems. Solving hard problems. Shipping real impact.
 </p>
-
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=spexcher&show_icons=true&locale=en&layout=compact&theme=vision-friendly-dark" alt="spexcher" /></p>
-
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=spexcher&show_icons=true&locale=en&theme=vision-friendly-dark" alt="spexcher" /></p>
-
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=spexcher&theme=vision-friendly-dark" alt="spexcher" /></p>
