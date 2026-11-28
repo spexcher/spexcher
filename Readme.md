@@ -2,9 +2,9 @@
 <!--                     CINEMATIC HEADER                      -->
 <!-- ========================================================= -->
 
-<p align="center">
+<!-- <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:161B22,100:1F6FEB&height=210&section=header&text=GOURAB%20MODAK&fontSize=52&fontColor=F0F6FC&fontAlignY=38&desc=Systems%20Engineer%20@%20TCS%20%E2%80%A2%20Data%20%26%20Backend%20Engineer%20%E2%80%A2%20Competitive%20Programmer&descSize=16&descAlignY=62&animation=fadeIn" width="100%" />
-</p>
+</p> -->
 
 <p align="center">
   <a href="https://spexcher.vercel.app">
