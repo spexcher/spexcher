@@ -1,587 +1,587 @@
-<!-- ========================================================= -->
-<!--                           HERO                            -->
-<!-- ========================================================= -->
+  <!-- ========================================================= -->
+  <!--                           HERO                            -->
+  <!-- ========================================================= -->
 
-<h1 align="center">Hi 👋, I'm Gourab Modak</h1>
+  <h1 align="center">Hi 👋, I'm Gourab Modak</h1>
 
-<h3 align="center">
-Systems Engineer @ TCS • Data & Backend Engineer • Competitive Programmer
-</h3>
+  <h3 align="center">
+  Systems Engineer @ TCS • Data & Backend Engineer • Competitive Programmer
+  </h3>
 
-<p align="center">
-Building scalable backend systems, enterprise data pipelines, developer tools, and high-performance software.
-</p>
+  <p align="center">
+  Building scalable backend systems, enterprise data pipelines, developer tools, and high-performance software.
+  </p>
 
-<p align="center">
+  <p align="center">
+    <a href="https://github.com/spexcher">
+      <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=22&duration=3500&pause=1000&color=58A6FF&center=true&vCenter=true&width=800&lines=Systems+Engineer+%40+TCS;Data+%26+Backend+Engineer;Competitive+Programmer;Distributed+Systems+%26+Cloud;Always+Building+Something+Interesting" alt="Typing SVG" />
+    </a>
+  </p>
+
+  <p align="center">
+    <a href="https://github.com/spexcher">
+      <img src="https://img.shields.io/github/followers/spexcher?style=for-the-badge&logo=github&label=Followers"/>
+    </a>
+    <a href="https://komarev.com/ghpvc/?username=spexcher">
+      <img src="https://komarev.com/ghpvc/?username=spexcher&style=for-the-badge&label=Profile+Views"/>
+    </a>
+  </p>
+
+  ---
+
+  # About Me
+
+  ```cpp
+  class GourabModak {
+  public:
+      string role = "Systems Engineer @ TCS (Data Engineer — Amgen)";
+      string location = "Kolkata, India";
+
+      vector<string> interests = {
+          "Backend Engineering",
+          "Data Engineering",
+          "Distributed Systems",
+          "Developer Tools",
+          "Competitive Programming",
+          "System Design"
+      };
+
+      vector<string> languages = {
+          "C++",
+          "Python",
+          "Java",
+          "TypeScript",
+          "Ruby",
+          "SQL"
+      };
+
+      void currently() {
+          EngineerEnterpriseDataPipelines();
+          BuildReliableSystems();
+          SolveInterestingProblems();
+          LearnEveryDay();
+      }
+  };
+  ```
+
+  ### Summary
+
+  - **Systems Engineer at Tata Consultancy Services (TCS)** working as a **Data Engineer** for **Amgen** (Databricks, Apache Spark, Reltio MDM, SQL)
+  - Former **Trainee Software Engineer at Kreeti Technologies** & **SWE Intern at iHub & HCi Foundation, IIT Mandi**
+  - B.Tech in Computer Science & Engineering from **Jalpaiguri Government Engineering College** (**9.33/10 CGPA**)
+  - IIT Madras **BS in Data Science (Foundational Level)** (**9.63/10 CGPA**)
+  - Solved **1500+** algorithmic problems across multiple platforms
+  - **Global Rank 211** in TCS CodeVita | **CodeChef 3★ (1700 Rating, Top 10%)** | **LeetCode Rating: 1650**
+  - **GATE 2025 (CS) AIR 3967** (Top 2.3% Nationwide)
+
+  ---
+
+  # Connect
+
+  <p align="center">
+
   <a href="https://github.com/spexcher">
-    <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=22&duration=3500&pause=1000&color=58A6FF&center=true&vCenter=true&width=800&lines=Systems+Engineer+%40+TCS;Data+%26+Backend+Engineer;Competitive+Programmer;Distributed+Systems+%26+Cloud;Always+Building+Something+Interesting" alt="Typing SVG" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
   </a>
-</p>
 
-<p align="center">
-  <a href="https://github.com/spexcher">
-    <img src="https://img.shields.io/github/followers/spexcher?style=for-the-badge&logo=github&label=Followers"/>
+  <a href="https://linkedin.com/in/gourabmodak">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin"/>
   </a>
-  <a href="https://komarev.com/ghpvc/?username=spexcher">
-    <img src="https://komarev.com/ghpvc/?username=spexcher&style=for-the-badge&label=Profile+Views"/>
+
+  <a href="https://leetcode.com/u/spexcher/">
+  <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
   </a>
-</p>
-
----
 
-# About Me
+  <a href="https://codeforces.com/profile/spexcher">
+  <img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge"/>
+  </a>
 
-```cpp
-class GourabModak {
-public:
-    string role = "Systems Engineer @ TCS (Data Engineer — Amgen)";
-    string location = "Kolkata, India";
+  <a href="https://www.codechef.com/users/spexcher">
+  <img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge"/>
+  </a>
 
-    vector<string> interests = {
-        "Backend Engineering",
-        "Data Engineering",
-        "Distributed Systems",
-        "Developer Tools",
-        "Competitive Programming",
-        "System Design"
-    };
+  <a href="https://codolio.com/profile/spexcher">
+  <img src="https://img.shields.io/badge/Codolio-2563EB?style=for-the-badge"/>
+  </a>
 
-    vector<string> languages = {
-        "C++",
-        "Python",
-        "Java",
-        "TypeScript",
-        "Ruby",
-        "SQL"
-    };
+  <a href="https://spexcher.vercel.app">
+  <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel"/>
+  </a>
 
-    void currently() {
-        EngineerEnterpriseDataPipelines();
-        BuildReliableSystems();
-        SolveInterestingProblems();
-        LearnEveryDay();
-    }
-};
-```
+  <a href="https://www.youtube.com/@spexcher">
+  <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube"/>
+  </a>
 
-### Summary
+  <a href="mailto:gourabmodak28092003@gmail.com">
+  <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail"/>
+  </a>
 
-- **Systems Engineer at Tata Consultancy Services (TCS)** working as a **Data Engineer** for **Amgen** (Databricks, Apache Spark, Reltio MDM, SQL)
-- Former **Trainee Software Engineer at Kreeti Technologies** & **SWE Intern at iHub & HCi Foundation, IIT Mandi**
-- B.Tech in Computer Science & Engineering from **Jalpaiguri Government Engineering College** (**9.33/10 CGPA**)
-- IIT Madras **BS in Data Science (Foundational Level)** (**9.63/10 CGPA**)
-- Solved **1500+** algorithmic problems across multiple platforms
-- **Global Rank 211** in TCS CodeVita | **CodeChef 3★ (1700 Rating, Top 10%)** | **LeetCode Rating: 1650**
-- **GATE 2025 (CS) AIR 3967** (Top 2.3% Nationwide)
+  </p>
 
----
+  ---
 
-# Connect
+  # Tech Stack
 
-<p align="center">
+  ### Languages
 
-<a href="https://github.com/spexcher">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
-</a>
+  <p align="center">
+  <img src="https://skillicons.dev/icons?i=cpp,python,java,ts,js,ruby,sql" />
+  </p>
 
-<a href="https://linkedin.com/in/gourabmodak">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin"/>
-</a>
+  ### Backend & Frameworks
 
-<a href="https://leetcode.com/u/spexcher/">
-<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
-</a>
+  <p align="center">
+  <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,rails" />
+  </p>
 
-<a href="https://codeforces.com/profile/spexcher">
-<img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge"/>
-</a>
+  ### Frontend
 
-<a href="https://www.codechef.com/users/spexcher">
-<img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge"/>
-</a>
+  <p align="center">
+  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,html,css" />
+  </p>
 
-<a href="https://codolio.com/profile/spexcher">
-<img src="https://img.shields.io/badge/Codolio-2563EB?style=for-the-badge"/>
-</a>
+  <p align="center">
+  Jekyll • Chakra UI
+  </p>
 
-<a href="https://spexcher.vercel.app">
-<img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel"/>
-</a>
+  ### Data Engineering & Databases
 
-<a href="https://www.youtube.com/@spexcher">
-<img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube"/>
-</a>
+  <p align="center">
+  <img src="https://skillicons.dev/icons?i=mongodb,postgres,redis" />
+  </p>
 
-<a href="mailto:gourabmodak28092003@gmail.com">
-<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail"/>
-</a>
+  <p align="center">
+  Databricks • Apache Spark • Reltio MDM
+  </p>
 
-</p>
+  ### Testing, Cloud & DevOps
 
----
+  <p align="center">
+  <img src="https://skillicons.dev/icons?i=aws,docker,git,github,githubactions,linux,postman,vscode,vercel" />
+  </p>
 
-# Tech Stack
+  <p align="center">
+  Playwright • CI/CD
+  </p>
 
-### Languages
+  ### AI / ML
 
-<p align="center">
-<img src="https://skillicons.dev/icons?i=cpp,python,java,ts,js,ruby,sql" />
-</p>
+  <p align="center">
+  <img src="https://skillicons.dev/icons?i=tensorflow" />
+  </p>
 
-### Backend & Frameworks
+  <p align="center">
+  NumPy • Pandas • Scikit-Learn • Statistics • Probability
+  </p>
 
-<p align="center">
-<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,rails" />
-</p>
+  ---
 
-### Frontend
+  # Areas of Interest
 
-<p align="center">
-<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,html,css" />
-</p>
+  - Backend Engineering
+  - Data Engineering & Master Data Management (MDM)
+  - Distributed Systems
+  - System Design
+  - Developer Tools & Test Automation
+  - Competitive Programming
+  - Machine Learning
 
-<p align="center">
-Jekyll • Chakra UI
-</p>
+  <!-- ========================================================= -->
+  <!--                        EXPERIENCE                         -->
+  <!-- ========================================================= -->
 
-### Data Engineering & Databases
+  # Experience
 
-<p align="center">
-<img src="https://skillicons.dev/icons?i=mongodb,postgres,redis" />
-</p>
+  ## Systems Engineer (Data Engineer — Client: Amgen)
+  ### Tata Consultancy Services (TCS) • Kolkata
+  **October 2026 – Present**
 
-<p align="center">
-Databricks • Apache Spark • Reltio MDM
-</p>
+  Contributing to enterprise data engineering and master data management initiatives for the Amgen project.
 
-### Testing, Cloud & DevOps
+  ### Contributions
 
-<p align="center">
-<img src="https://skillicons.dev/icons?i=aws,docker,git,github,githubactions,linux,postman,vscode,vercel" />
-</p>
+  - Contributed to data engineering pipelines and initiatives for the **Amgen** project using **Databricks** and **Apache Spark**
+  - Worked with **Reltio Master Data Management (MDM)** for enterprise master data management workflows
+  - Utilized **SQL** for large-scale data querying, transformation, and validation
 
-<p align="center">
-Playwright • CI/CD
-</p>
+  **Skills**
 
-### AI / ML
+  `Databricks` `Apache Spark` `Reltio MDM` `SQL`
 
-<p align="center">
-<img src="https://skillicons.dev/icons?i=tensorflow" />
-</p>
+  ---
 
-<p align="center">
-NumPy • Pandas • Scikit-Learn • Statistics • Probability
-</p>
+  ## Trainee Software Engineer
+  ### Kreeti Technologies Private Limited • Kolkata
+  **August 2026 – September 2026**
 
----
+  Worked across full-stack web development, E2E test automation, and enterprise GRC platform engineering.
 
-# Areas of Interest
+  ### Contributions
 
-- Backend Engineering
-- Data Engineering & Master Data Management (MDM)
-- Distributed Systems
-- System Design
-- Developer Tools & Test Automation
-- Competitive Programming
-- Machine Learning
+  - Built and updated **20+ web pages** using **Ruby on Rails**, **JavaScript**, **React**, **Tailwind CSS**, **Jekyll**, and **HTML**, delivering frontend and styling improvements
+  - Developed functional pages and blogs with **Jekyll** while resolving CSS, UI, and functional issues across existing components
+  - Developed **4 Playwright E2E tests** for real application workflows, debugging failures via issue reproduction, test validation, and root-cause analysis
+  - Contributed to **Kawach.AI** (a GRC platform) across workflows, implementation, testing, and troubleshooting, with exposure to **AWS** deployment
+  - Used **Git/GitHub** in team development with branching strategies, **CI/CD** workflows, automated triggers, and large codebases
 
-<!-- ========================================================= -->
-<!--                        EXPERIENCE                         -->
-<!-- ========================================================= -->
+  **Skills**
 
-# Experience
+  `Ruby on Rails` `React` `Playwright` `Automation` `GRC` `Tailwind CSS` `SQL` `Jekyll` `JavaScript` `AWS`
 
-## Systems Engineer (Data Engineer — Client: Amgen)
-### Tata Consultancy Services (TCS) • Kolkata
-**October 2026 – Present**
+  ---
 
-Contributing to enterprise data engineering and master data management initiatives for the Amgen project.
+  ## Software Engineering Intern
+  ### iHub & HCi Foundation, IIT Mandi
+  **May 2024 – July 2024**
 
-### Contributions
+  Worked on healthcare AI, machine learning, and signal processing for neurological disorder analysis.
 
-- Contributed to data engineering pipelines and initiatives for the **Amgen** project using **Databricks** and **Apache Spark**
-- Worked with **Reltio Master Data Management (MDM)** for enterprise master data management workflows
-- Utilized **SQL** for large-scale data querying, transformation, and validation
+  ### Contributions
 
-**Skills**
+  - Automated EEG signal processing pipeline for **64-channel ANT Neuro devices**
+  - Reduced manual preprocessing effort by **40%** across datasets containing **150+ patients**
+  - Built and evaluated **7 Machine Learning models**, achieving **80%+ accuracy** for Parkinson's disease severity prediction
+  - Optimized model performance using Grid Search
+  - Developed a QR-based attendance management system for laboratory workflow automation
 
-`Databricks` `Apache Spark` `Reltio MDM` `SQL`
+  **Skills**
 
----
+  `Python` `Machine Learning` `Signal Processing` `Scikit-Learn` `Statistics` `Research`
 
-## Trainee Software Engineer
-### Kreeti Technologies Private Limited • Kolkata
-**August 2026 – September 2026**
+  ---
 
-Worked across full-stack web development, E2E test automation, and enterprise GRC platform engineering.
+  ## AI/ML Core Team Member & DSA Mentor
+  ### Google Developer Student Clubs (GDSC)
+  **August 2023 – May 2026**
 
-### Contributions
+  Worked with the AI/ML core team while mentoring students in Data Structures & Algorithms and organizing technical events.
 
-- Built and updated **20+ web pages** using **Ruby on Rails**, **JavaScript**, **React**, **Tailwind CSS**, **Jekyll**, and **HTML**, delivering frontend and styling improvements
-- Developed functional pages and blogs with **Jekyll** while resolving CSS, UI, and functional issues across existing components
-- Developed **4 Playwright E2E tests** for real application workflows, debugging failures via issue reproduction, test validation, and root-cause analysis
-- Contributed to **Kawach.AI** (a GRC platform) across workflows, implementation, testing, and troubleshooting, with exposure to **AWS** deployment
-- Used **Git/GitHub** in team development with branching strategies, **CI/CD** workflows, automated triggers, and large codebases
+  ### Responsibilities
 
-**Skills**
+  - Mentored **100+ students** in Data Structures & Algorithms
+  - Conducted coding bootcamps, technical workshops, and introductory AI/ML sessions
+  - Collaborated with a **10-member team** to execute hackathons, coding contests, and technical events for **500+ participants**
 
-`Ruby on Rails` `React` `Playwright` `Automation` `GRC` `Tailwind CSS` `SQL` `Jekyll` `JavaScript` `AWS`
+  **Skills**
 
----
+  `Algorithms` `Problem Solving` `Mentoring` `Machine Learning` `Leadership`
 
-## Software Engineering Intern
-### iHub & HCi Foundation, IIT Mandi
-**May 2024 – July 2024**
+  ---
 
-Worked on healthcare AI, machine learning, and signal processing for neurological disorder analysis.
+  ## Experience Summary
 
-### Contributions
+  | Area | Highlights |
+  |-------|------------|
+  | Data Engineering | Databricks, Apache Spark, Reltio MDM, SQL (TCS — Amgen) |
+  | Full-Stack & QA | 20+ web pages, 4 Playwright E2E tests, Kawach.AI GRC, AWS (Kreeti) |
+  | Research & AI | 64-ch EEG pipeline, 40% effort reduction, 7 ML models, 80%+ accuracy (IIT Mandi) |
+  | Mentorship & Leadership | 100+ students mentored, events for 500+ participants (GDSC) |
 
-- Automated EEG signal processing pipeline for **64-channel ANT Neuro devices**
-- Reduced manual preprocessing effort by **40%** across datasets containing **150+ patients**
-- Built and evaluated **7 Machine Learning models**, achieving **80%+ accuracy** for Parkinson's disease severity prediction
-- Optimized model performance using Grid Search
-- Developed a QR-based attendance management system for laboratory workflow automation
+  <!-- ========================================================= -->
+  <!--                  FEATURED PROJECTS                        -->
+  <!-- ========================================================= -->
 
-**Skills**
+  # Featured Projects
 
-`Python` `Machine Learning` `Signal Processing` `Scikit-Learn` `Statistics` `Research`
+  ## Pictionary — Real-Time Multiplayer Drawing Game
+  *Dec 2025 – Feb 2026*
 
----
+  > A production-style multiplayer drawing platform focused on real-time synchronization, fault tolerance, and scalability.
 
-## AI/ML Core Team Member & DSA Mentor
-### Google Developer Student Clubs (GDSC)
-**August 2023 – May 2026**
+  <p align="center">
 
-Worked with the AI/ML core team while mentoring students in Data Structures & Algorithms and organizing technical events.
+  <a href="https://github.com/spexcher/Pictionary">
+  <img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github"/>
+  </a>
 
-### Responsibilities
+  </p>
 
-- Mentored **100+ students** in Data Structures & Algorithms
-- Conducted coding bootcamps, technical workshops, and introductory AI/ML sessions
-- Collaborated with a **10-member team** to execute hackathons, coding contests, and technical events for **500+ participants**
+  **Highlights**
 
-**Skills**
+  - Real-time multiplayer architecture powered by Socket.IO, hosting **50+ concurrent players** across multiple rooms
+  - Handles **100+ real-time socket events/second** with sub-second synchronization and atomic state replication via **Redis**
+  - Orchestrated round lifecycle management with Redis-backed persistence, ensuring **100% state recovery** during client reconnects
+  - Session-based recovery and drawing history snapshots restoring dropped users within **2 seconds**
+  - Dockerized deployment
 
-`Algorithms` `Problem Solving` `Mentoring` `Machine Learning` `Leadership`
+  **Tech Stack**
 
----
+  `TypeScript` `Node.js` `Express` `Socket.IO` `Redis` `MongoDB` `Docker` `Tailwind CSS`
 
-## Experience Summary
+  ---
 
-| Area | Highlights |
-|-------|------------|
-| Data Engineering | Databricks, Apache Spark, Reltio MDM, SQL (TCS — Amgen) |
-| Full-Stack & QA | 20+ web pages, 4 Playwright E2E tests, Kawach.AI GRC, AWS (Kreeti) |
-| Research & AI | 64-ch EEG pipeline, 40% effort reduction, 7 ML models, 80%+ accuracy (IIT Mandi) |
-| Mentorship & Leadership | 100+ students mentored, events for 500+ participants (GDSC) |
+  ## AegisQueue — Distributed Job Queue System
+  *Dec 2024 – Jan 2026*
 
-<!-- ========================================================= -->
-<!--                  FEATURED PROJECTS                        -->
-<!-- ========================================================= -->
+  > A distributed background job processing system designed for concurrency, reliability, and fault tolerance.
 
-# Featured Projects
+  <p align="center">
 
-## Pictionary — Real-Time Multiplayer Drawing Game
-*Dec 2025 – Feb 2026*
+  <a href="https://github.com/spexcher/distributed-job-queue">
+  <img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github"/>
+  </a>
 
-> A production-style multiplayer drawing platform focused on real-time synchronization, fault tolerance, and scalability.
+  </p>
 
-<p align="center">
+  **Highlights**
 
-<a href="https://github.com/spexcher/Pictionary">
-<img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github"/>
-</a>
+  - Concurrent multi-worker execution with atomic **MongoDB** locking, ensuring **zero duplicate execution**
+  - Validated throughput under concurrent load, sustaining **200+ jobs/minute** across multiple workers
+  - State-driven lifecycle engine (`QUEUED → RUNNING → SUCCESS`) with priority scheduling and retry enforcement (**0% permanent job loss**)
+  - Heartbeat-based worker monitoring for automatic stalled-job recovery within **<30 seconds**
 
-</p>
+  **Tech Stack**
 
-**Highlights**
+  `Python` `FastAPI` `MongoDB` `Redis` `React` `Node.js` `Express` `Tailwind CSS`
 
-- Real-time multiplayer architecture powered by Socket.IO, hosting **50+ concurrent players** across multiple rooms
-- Handles **100+ real-time socket events/second** with sub-second synchronization and atomic state replication via **Redis**
-- Orchestrated round lifecycle management with Redis-backed persistence, ensuring **100% state recovery** during client reconnects
-- Session-based recovery and drawing history snapshots restoring dropped users within **2 seconds**
-- Dockerized deployment
+  ---
 
-**Tech Stack**
+  ## Competitive Programming Editor
+  *Aug 2025 – Sep 2025*
 
-`TypeScript` `Node.js` `Express` `Socket.IO` `Redis` `MongoDB` `Docker` `Tailwind CSS`
+  > Browser-based IDE built specifically for competitive programmers.
 
----
+  <p align="center">
 
-## AegisQueue — Distributed Job Queue System
-*Dec 2024 – Jan 2026*
+  <a href="https://github.com/spexcher/ceditor">
+  <img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github"/>
+  </a>
 
-> A distributed background job processing system designed for concurrency, reliability, and fault tolerance.
+  <a href="https://ceditor.vercel.app">
+  <img src="https://img.shields.io/badge/Live_Demo-2563EB?style=for-the-badge"/>
+  </a>
 
-<p align="center">
+  </p>
 
-<a href="https://github.com/spexcher/distributed-job-queue">
-<img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github"/>
-</a>
+  **Highlights**
 
-</p>
+  - Integrated **Monaco Editor** (VS Code engine) for IntelliSense, syntax highlighting, and auto-completion
+  - Multi-language support (**3+ languages**: C++, Python, Java, and more) with custom CP snippet templates
+  - Browser-based execution with zero setup required
 
-**Highlights**
+  **Tech Stack**
 
-- Concurrent multi-worker execution with atomic **MongoDB** locking, ensuring **zero duplicate execution**
-- Validated throughput under concurrent load, sustaining **200+ jobs/minute** across multiple workers
-- State-driven lifecycle engine (`QUEUED → RUNNING → SUCCESS`) with priority scheduling and retry enforcement (**0% permanent job loss**)
-- Heartbeat-based worker monitoring for automatic stalled-job recovery within **<30 seconds**
+  `React.js` `Node.js` `Monaco Editor` `Tailwind CSS` `Chakra UI`
 
-**Tech Stack**
+  ---
 
-`Python` `FastAPI` `MongoDB` `Redis` `React` `Node.js` `Express` `Tailwind CSS`
+  ## Algorithms in Motion
 
----
+  > Interactive graph algorithm visualizer for learning and teaching graph algorithms.
 
-## Competitive Programming Editor
-*Aug 2025 – Sep 2025*
+  <p align="center">
 
-> Browser-based IDE built specifically for competitive programmers.
+  <a href="https://github.com/spexcher/graphvisualizer">
+  <img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github"/>
+  </a>
 
-<p align="center">
+  <a href="https://graphvisualizer.vercel.app">
+  <img src="https://img.shields.io/badge/Live_Demo-2563EB?style=for-the-badge"/>
+  </a>
 
-<a href="https://github.com/spexcher/ceditor">
-<img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github"/>
-</a>
+  </p>
 
-<a href="https://ceditor.vercel.app">
-<img src="https://img.shields.io/badge/Live_Demo-2563EB?style=for-the-badge"/>
-</a>
+  **Highlights**
 
-</p>
+  - Interactive graph editor with educational animations
+  - Visualizes BFS / DFS, Topological Sort, Hamiltonian Path, and Euler Cycle
 
-**Highlights**
+  **Tech Stack**
 
-- Integrated **Monaco Editor** (VS Code engine) for IntelliSense, syntax highlighting, and auto-completion
-- Multi-language support (**3+ languages**: C++, Python, Java, and more) with custom CP snippet templates
-- Browser-based execution with zero setup required
+  `React` `JavaScript` `SVG` `Tailwind CSS`
 
-**Tech Stack**
+  ---
 
-`React.js` `Node.js` `Monaco Editor` `Tailwind CSS` `Chakra UI`
+  <!-- ========================================================= -->
+  <!--             COMPETITIVE PROGRAMMING                       -->
+  <!-- ========================================================= -->
 
----
+  # Competitive Programming
 
-## Algorithms in Motion
+  Problem solving has been a core part of my journey as a software engineer. I regularly participate in programming contests and enjoy designing efficient algorithms and data structures.
 
-> Interactive graph algorithm visualizer for learning and teaching graph algorithms.
+  ## Snapshot
 
-<p align="center">
+  | Metric | Value |
+  |---------|------:|
+  | Problems Solved | **1500+** |
+  | LeetCode Rating | **1650** |
+  | CodeChef Rating | **1700 (3★ — Top 10%)** |
+  | Codeforces Rating | **1200** |
+  | TCS CodeVita 2025 | **Global Rank 211** |
+  | GATE 2025 (CS) | **AIR 3967 (Top 2.3% of 170,000+)** |
 
-<a href="https://github.com/spexcher/graphvisualizer">
-<img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github"/>
-</a>
+  ---
 
-<a href="https://graphvisualizer.vercel.app">
-<img src="https://img.shields.io/badge/Live_Demo-2563EB?style=for-the-badge"/>
-</a>
+  ## Coding Profiles
 
-</p>
+  <p align="center">
 
-**Highlights**
+  <a href="https://leetcode.com/u/spexcher/">
+    <img src="https://leetcard.jacoblin.cool/spexcher?theme=dark&font=JetBrains%20Mono&ext=contest" />
+  </a>
 
-- Interactive graph editor with educational animations
-- Visualizes BFS / DFS, Topological Sort, Hamiltonian Path, and Euler Cycle
+  </p>
 
-**Tech Stack**
+  <p align="center">
 
-`React` `JavaScript` `SVG` `Tailwind CSS`
+  <img src="https://codeforces-readme-stats.vercel.app/api/card?username=spexcher" />
 
----
+  </p>
 
-<!-- ========================================================= -->
-<!--             COMPETITIVE PROGRAMMING                       -->
-<!-- ========================================================= -->
+  <p align="center">
 
-# Competitive Programming
+  <a href="https://www.codechef.com/users/spexcher">
+    <img src="https://img.shields.io/badge/CodeChef-spexcher-5B4638?style=for-the-badge&logo=codechef&logoColor=white"/>
+  </a>
 
-Problem solving has been a core part of my journey as a software engineer. I regularly participate in programming contests and enjoy designing efficient algorithms and data structures.
+  <a href="https://www.hackerrank.com/profile/spexcher">
+    <img src="https://img.shields.io/badge/HackerRank-spexcher-00EA64?style=for-the-badge&logo=hackerrank&logoColor=white"/>
+  </a>
 
-## Snapshot
+  <a href="https://codolio.com/profile/spexcher">
+    <img src="https://img.shields.io/badge/Codolio-Portfolio-2563EB?style=for-the-badge"/>
+  </a>
 
-| Metric | Value |
-|---------|------:|
-| Problems Solved | **1500+** |
-| LeetCode Rating | **1650** |
-| CodeChef Rating | **1700 (3★ — Top 10%)** |
-| Codeforces Rating | **1200** |
-| TCS CodeVita 2025 | **Global Rank 211** |
-| GATE 2025 (CS) | **AIR 3967 (Top 2.3% of 170,000+)** |
+  </p>
 
----
+  ---
 
-## Coding Profiles
+  ## Favorite Topics
 
-<p align="center">
+  - Dynamic Programming
+  - Graph Algorithms
+  - Trees
+  - Binary Search
+  - Segment Trees
+  - Number Theory
+  - Greedy Algorithms
+  - Bit Manipulation
+  - Strings
+  - Backtracking
 
-<a href="https://leetcode.com/u/spexcher/">
-  <img src="https://leetcard.jacoblin.cool/spexcher?theme=dark&font=JetBrains%20Mono&ext=contest" />
-</a>
+  ---
 
-</p>
+  ## Platforms
 
-<p align="center">
+  | Platform | Profile |
+  |----------|---------|
+  | LeetCode | https://leetcode.com/u/spexcher/ |
+  | Codeforces | https://codeforces.com/profile/spexcher |
+  | CodeChef | https://www.codechef.com/users/spexcher |
+  | Codolio | https://codolio.com/profile/spexcher |
+  | GitHub | https://github.com/spexcher |
+  | Portfolio | https://spexcher.vercel.app |
 
-<img src="https://codeforces-readme-stats.vercel.app/api/card?username=spexcher" />
+  ---
 
-</p>
+  ## Currently Exploring
 
-<p align="center">
+  - Enterprise Data Engineering (Databricks, Spark, MDM)
+  - Advanced Dynamic Programming
+  - Distributed Systems & System Design
+  - High Performance Backend Engineering
+  - Open Source Development
 
-<a href="https://www.codechef.com/users/spexcher">
-  <img src="https://img.shields.io/badge/CodeChef-spexcher-5B4638?style=for-the-badge&logo=codechef&logoColor=white"/>
-</a>
+  ---
 
-<a href="https://www.hackerrank.com/profile/spexcher">
-  <img src="https://img.shields.io/badge/HackerRank-spexcher-00EA64?style=for-the-badge&logo=hackerrank&logoColor=white"/>
-</a>
+  <!-- ========================================================= -->
+  <!--                 RESEARCH & PUBLICATIONS                   -->
+  <!-- ========================================================= -->
 
-<a href="https://codolio.com/profile/spexcher">
-  <img src="https://img.shields.io/badge/Codolio-Portfolio-2563EB?style=for-the-badge"/>
-</a>
+  # Research & Publications
 
-</p>
+  I enjoy exploring the intersection of software engineering, machine learning, distributed systems, and healthcare through academic research.
 
----
+  ---
 
-## Favorite Topics
+  ## AutoFedRL
 
-- Dynamic Programming
-- Graph Algorithms
-- Trees
-- Binary Search
-- Segment Trees
-- Number Theory
-- Greedy Algorithms
-- Bit Manipulation
-- Strings
-- Backtracking
+  ### Dynamic Framework for Hematological Image Classification through Privacy-Preserving Collaborative Learning
 
----
+  - **Conference:** International Conference on Data Electronics and Computing (ICDEC 2025)
+  - **Publisher:** Springer
+  - **Status:** **Published**
 
-## Platforms
+  ### Research Areas
 
-| Platform | Profile |
-|----------|---------|
-| LeetCode | https://leetcode.com/u/spexcher/ |
-| Codeforces | https://codeforces.com/profile/spexcher |
-| CodeChef | https://www.codechef.com/users/spexcher |
-| Codolio | https://codolio.com/profile/spexcher |
-| GitHub | https://github.com/spexcher |
-| Portfolio | https://spexcher.vercel.app |
+  - Federated Learning • Privacy-Preserving AI • Medical Image Classification • Distributed Machine Learning
 
----
+  ### Summary
 
-## Currently Exploring
+  Designed a federated learning framework enabling collaborative training across multiple medical institutions without sharing sensitive patient data, improving privacy while maintaining model performance.
 
-- Enterprise Data Engineering (Databricks, Spark, MDM)
-- Advanced Dynamic Programming
-- Distributed Systems & System Design
-- High Performance Backend Engineering
-- Open Source Development
+  ---
 
----
+  ## Towards Resource-Efficient Automation
 
-<!-- ========================================================= -->
-<!--                 RESEARCH & PUBLICATIONS                   -->
-<!-- ========================================================= -->
+  ### A Comprehensive Survey on Sustainable IoT-Robotics Systems
 
-# Research & Publications
+  - **Conference:** National Conference on Advanced Computing in Sustainable Development (ACSD 2025)
+  - **Status:** **Accepted**
 
-I enjoy exploring the intersection of software engineering, machine learning, distributed systems, and healthcare through academic research.
+  ### Research Areas
 
----
+  - Internet of Things • Robotics • Sustainable Computing • Smart Automation
 
-## AutoFedRL
+  ### Summary
 
-### Dynamic Framework for Hematological Image Classification through Privacy-Preserving Collaborative Learning
+  Surveyed recent developments in IoT and robotics with emphasis on scalable, energy-efficient automation systems for sustainable applications.
 
-- **Conference:** International Conference on Data Electronics and Computing (ICDEC 2025)
-- **Publisher:** Springer
-- **Status:** **Published**
+  ---
 
-### Research Areas
+  ## Publications
 
-- Federated Learning • Privacy-Preserving AI • Medical Image Classification • Distributed Machine Learning
+  | Year | Publication | Venue | Status |
+  |------|-------------|-------|--------|
+  | 2025 | AutoFedRL | Springer ICDEC 2025 | **Published** |
+  | 2025 | Sustainable IoT-Robotics Survey | ACSD 2025 | **Accepted** |
 
-### Summary
+  ---
 
-Designed a federated learning framework enabling collaborative training across multiple medical institutions without sharing sensitive patient data, improving privacy while maintaining model performance.
+  <!-- ========================================================= -->
+  <!--                     ACHIEVEMENTS                          -->
+  <!-- ========================================================= -->
 
----
+  # Achievements & Education
 
-## Towards Resource-Efficient Automation
+  ## Education
 
-### A Comprehensive Survey on Sustainable IoT-Robotics Systems
+  | Year | Degree | Institute | CGPA |
+  |------|--------|-----------|-----:|
+  | 2026 | B.Tech in Computer Science & Engineering | Jalpaiguri Government Engineering College | **9.33 / 10** |
+  | 2024 | BS in Data Science (Foundational Level) | Indian Institute of Technology Madras | **9.63 / 10** |
 
-- **Conference:** National Conference on Advanced Computing in Sustainable Development (ACSD 2025)
-- **Status:** **Accepted**
+  ---
 
-### Research Areas
+  ## Competitive Programming & National Exams
 
-- Internet of Things • Robotics • Sustainable Computing • Smart Automation
+  | Achievement | Details |
+  |-------------|---------|
+  | TCS CodeVita 2025 | **Global Rank 211** |
+  | CodeChef | **3★ Programmer (1700 Rating, Top 10%)** |
+  | Problems Solved | **1500+** |
+  | LeetCode | **Rating 1650** |
+  | Codeforces | **Rating 1200** |
+  | GATE 2025 (CS) | **AIR 3967** among 170,000+ candidates (**Top 2.3% Nationwide**) |
+  | WBJEE 2022 | **Rank 2152 (Top 1%)** |
+  | JEE Main 2022 | **94.2%ile (Top 2% in Mathematics)** |
 
-### Summary
+  ---
 
-Surveyed recent developments in IoT and robotics with emphasis on scalable, energy-efficient automation systems for sustainable applications.
+  ## Certifications & Academic Honors
 
----
+  - **NPTEL Silver Medalist — Top 1%** in Database Management Systems (DBMS)
+  - **NPTEL Silver Medalist — Top 5%** in Data Structures using Python, The Joy of Computing using Python, and Discrete Mathematics
+  - **Springer ICDEC 2025** Publication (**Published**)
+  - **ACSD 2025** Publication (**Accepted**)
 
-## Publications
+  ---
 
-| Year | Publication | Venue | Status |
-|------|-------------|-------|--------|
-| 2025 | AutoFedRL | Springer ICDEC 2025 | **Published** |
-| 2025 | Sustainable IoT-Robotics Survey | ACSD 2025 | **Accepted** |
+  ## Beyond Code
 
----
-
-<!-- ========================================================= -->
-<!--                     ACHIEVEMENTS                          -->
-<!-- ========================================================= -->
-
-# Achievements & Education
-
-## Education
-
-| Year | Degree | Institute | CGPA |
-|------|--------|-----------|-----:|
-| 2026 | B.Tech in Computer Science & Engineering | Jalpaiguri Government Engineering College | **9.33 / 10** |
-| 2024 | BS in Data Science (Foundational Level) | Indian Institute of Technology Madras | **9.63 / 10** |
-
----
-
-## Competitive Programming & National Exams
-
-| Achievement | Details |
-|-------------|---------|
-| TCS CodeVita 2025 | **Global Rank 211** |
-| CodeChef | **3★ Programmer (1700 Rating, Top 10%)** |
-| Problems Solved | **1500+** |
-| LeetCode | **Rating 1650** |
-| Codeforces | **Rating 1200** |
-| GATE 2025 (CS) | **AIR 3967** among 170,000+ candidates (**Top 2.3% Nationwide**) |
-| WBJEE 2022 | **Rank 2152 (Top 1%)** |
-| JEE Main 2022 | **94.2%ile (Top 2% in Mathematics)** |
-
----
-
-## Certifications & Academic Honors
-
-- **NPTEL Silver Medalist — Top 1%** in Database Management Systems (DBMS)
-- **NPTEL Silver Medalist — Top 5%** in Data Structures using Python, The Joy of Computing using Python, and Discrete Mathematics
-- **Springer ICDEC 2025** Publication (**Published**)
-- **ACSD 2025** Publication (**Accepted**)
-
----
-
-## Beyond Code
-
-- Competitive Programming
-- Backend & Data Engineering
-- Open Source
-- Research
-- Technical Mentoring
+  - Competitive Programming
+  - Backend & Data Engineering
+  - Open Source
+  - Research
+  - Technical Mentoring
